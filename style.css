@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: #000;
+  font-family: "PT Sans", sans-serif;
+}
+
+body {
+  height: 100%;
+  width: 100%;
+  overflow-x: hidden;
+  background-color: #111;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.innovation {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.innovation_bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+.innovation_bg_media {
+  position: absolute !important;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-position: center;
+}
+
+.innovation_bg_figure {
+  position: relative;
+  width: inherit;
+  height: inherit;
+}
+
+.innovation_side {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100vh;
+  padding: 0 5vw;
+}
+
+.innovation_card {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 30vw;
+  height: 80vh;
+  background-color: rgb(222, 220, 222);
+  border-radius: 1vw;
+  overflow: hidden;
+}
+
+.innovation_card_container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 2vh;
+  padding: 4vh 2vw;
+}
+
+.innovation_card_heading {
+  height: 4vh;
+  text-align: center;
+  overflow: hidden;
+}
+
+.innovation_card_paragraph {
+  height: 20vh;
+  text-align: center;
+  overflow: hidden;
+}
+
+.innovation_card_thumbnail {
+  position: relative;
+  width: 100%;
+  height: 35vh;
+  overflow: hidden;
+}
+
+.innovation_card_thumbnail img {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+#page1,
+#page2 {
+  width: 100%;
+  height: 100vh;
+  background-color: #222;
+}
+
+/* Flash Line */
+.split-flash-line {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0),
+    rgba(255, 255, 255, 0.9),
+    rgba(255, 255, 255, 0)
+  );
+  transform: scaleX(0);
+  opacity: 0;
+  mix-blend-mode: screen;
+}
+
+.cell {
+  transform: none !important;
+  backface-visibility: hidden;
+}
